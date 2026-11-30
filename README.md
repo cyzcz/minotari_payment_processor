@@ -2,6 +2,10 @@
 
 The Minotari Payment Processor is a service designed to handle and automate payment processing within the Minotari ecosystem. It integrates with a Tari base node and a Payment Receiver (PR) API to manage payment batches, sign transactions, broadcast them to the network, and confirm their status on-chain.
 
+##
+
+This is not production ready yet.
+
 ## Workspaces
 
 This project consists of two main workspaces:
